@@ -1,0 +1,6 @@
+interface:
+  display_name: "PS Layer Split"
+  short_description: "位图转分层 PSD：高清重绘、独立智能对象与可编辑文字，复用已有素材"
+  default_prompt: "使用 $ps-layer-split 按已确认规则拆分psd，复用已有素材，交付分层 PSD 和检验预览。"
+policy:
+  allow_implicit_invocation: true
